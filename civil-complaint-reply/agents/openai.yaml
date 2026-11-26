@@ -1,0 +1,3 @@
+interface:
+  display_name: "민원 답변"
+  short_description: "민원별 법령 근거를 확인하고 한글 답변 초안을 작성합니다"
